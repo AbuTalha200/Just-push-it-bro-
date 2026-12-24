@@ -1,6 +1,0 @@
-{
-  "name": "EditoHub — Remotion Storyboard Studio",
-  "description": "Remotion-powered 9-scene video storyboard and motion preview studio built from raw footage and typography references.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
